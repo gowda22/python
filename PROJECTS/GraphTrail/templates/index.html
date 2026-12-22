@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GraphTrail — Career Skill Navigator</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="dot"></span> GraphTrail</div>
+  <div class="status" id="status">Checking database…</div>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">GRAPH-POWERED CAREER EXPLORATION</p>
+      <h1>Turn the skills you have into the roles you can reach.</h1>
+      <p class="hero-copy">Pick your current skills. GraphTrail follows the relationships between skills, roles and companies to surface realistic next steps.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <div>
+        <h2>1. Select your skills</h2>
+        <p>Choose a few skills you already know.</p>
+      </div>
+      <button class="primary" id="recommendBtn">Find my roles →</button>
+    </div>
+    <div id="skills" class="chips"></div>
+    <div id="selected" class="selected"></div>
+  </section>
+
+  <section id="results" class="results hidden">
+    <div class="results-head">
+      <div>
+        <p class="eyebrow">GRAPH RESULTS</p>
+        <h2>Roles you can explore</h2>
+      </div>
+      <div id="count" class="count"></div>
+    </div>
+    <div id="roleCards" class="grid"></div>
+
+    <div class="panel bridge">
+      <div>
+        <p class="eyebrow">NEXT SKILLS</p>
+        <h2>Bridge skills</h2>
+        <p>These skills appear on paths from your current skills toward multiple roles.</p>
+      </div>
+      <div id="bridgeSkills" class="chips"></div>
+    </div>
+  </section>
+
+  <section class="panel search-panel">
+    <div>
+      <p class="eyebrow">EXPLORE THE GRAPH</p>
+      <h2>Search roles, companies or skills</h2>
+    </div>
+    <div class="search-row">
+      <input id="searchInput" placeholder="e.g. Backend, AWS, Data…" />
+      <button class="secondary" id="searchBtn">Search</button>
+    </div>
+    <div id="searchResults"></div>
+  </section>
+</main>
+
+<div id="toast" class="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
