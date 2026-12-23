@@ -1,0 +1,234 @@
+{
+  "labels": [
+    "Angry",
+    "Disgust",
+    "Fear",
+    "Happy",
+    "Sad",
+    "Surprise",
+    "Neutral"
+  ],
+  "validation_total": 3589,
+  "candidates": [
+    {
+      "models": [
+        "original"
+      ],
+      "views": 1,
+      "validation_correct": 2354
+    },
+    {
+      "models": [
+        "original"
+      ],
+      "views": 2,
+      "validation_correct": 2370
+    },
+    {
+      "models": [
+        "original"
+      ],
+      "views": 4,
+      "validation_correct": 2397
+    },
+    {
+      "models": [
+        "companion"
+      ],
+      "views": 1,
+      "validation_correct": 2344
+    },
+    {
+      "models": [
+        "companion"
+      ],
+      "views": 2,
+      "validation_correct": 2379
+    },
+    {
+      "models": [
+        "companion"
+      ],
+      "views": 4,
+      "validation_correct": 2403
+    },
+    {
+      "models": [
+        "original",
+        "companion"
+      ],
+      "views": 1,
+      "validation_correct": 2337
+    },
+    {
+      "models": [
+        "original",
+        "companion"
+      ],
+      "views": 2,
+      "validation_correct": 2383
+    },
+    {
+      "models": [
+        "original",
+        "companion"
+      ],
+      "views": 4,
+      "validation_correct": 2403
+    }
+  ],
+  "selected": {
+    "models": [
+      "companion"
+    ],
+    "views": 4,
+    "validation_correct": 2403
+  },
+  "baseline": {
+    "correct": 2367,
+    "total": 3589,
+    "accuracy": 0.6595151852883812,
+    "confusion_matrix": [
+      [
+        280,
+        2,
+        58,
+        15,
+        73,
+        11,
+        52
+      ],
+      [
+        14,
+        34,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        62,
+        2,
+        231,
+        16,
+        101,
+        71,
+        45
+      ],
+      [
+        21,
+        1,
+        19,
+        753,
+        28,
+        18,
+        39
+      ],
+      [
+        50,
+        2,
+        58,
+        25,
+        328,
+        9,
+        122
+      ],
+      [
+        8,
+        1,
+        55,
+        21,
+        6,
+        315,
+        10
+      ],
+      [
+        21,
+        2,
+        32,
+        29,
+        103,
+        13,
+        426
+      ]
+    ]
+  },
+  "upgraded": {
+    "correct": 2443,
+    "total": 3589,
+    "accuracy": 0.6806910002786292,
+    "confusion_matrix": [
+      [
+        284,
+        8,
+        54,
+        18,
+        78,
+        11,
+        38
+      ],
+      [
+        8,
+        38,
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        60,
+        4,
+        232,
+        16,
+        114,
+        62,
+        40
+      ],
+      [
+        15,
+        0,
+        18,
+        781,
+        22,
+        16,
+        27
+      ],
+      [
+        51,
+        1,
+        63,
+        31,
+        350,
+        6,
+        92
+      ],
+      [
+        5,
+        0,
+        41,
+        21,
+        4,
+        336,
+        9
+      ],
+      [
+        26,
+        3,
+        42,
+        28,
+        95,
+        10,
+        422
+      ]
+    ]
+  },
+  "test_partition": "FER2013 PrivateTest",
+  "training_examples": 28709,
+  "companion_validation_by_epoch": [
+    0.6492059230804443,
+    0.6528280973434448,
+    0.653106689453125
+  ]
+}

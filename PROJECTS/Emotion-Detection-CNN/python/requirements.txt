@@ -1,0 +1,7 @@
+tensorflow==2.20.0
+opencv-python==4.11.0.86
+h5py>=3.11,<4
+numpy>=1.26,<2.3
+pyarrow>=18,<25
+onnxruntime>=1.17,<2
+scipy>=1.11,<2

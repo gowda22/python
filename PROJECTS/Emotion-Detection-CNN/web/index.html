@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f6f2">
+<title>Expression Lab · Facial expression recognition</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="data:,">
+<script defer src="vendor/face-api.js"></script><script defer src="vendor/ort/ort.wasm.min.js"></script><script defer src="inference.js"></script><script defer src="reports.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="shell bar"><a class="brand" href="./"><span class="brandmark" aria-hidden="true">∿</span> Expression Lab</a><span class="project">GOWDA V L <span>/</span> COMPUTER VISION</span></div></header>
+<main class="shell">
+<div class="intro"><div><h1>Expression studio<span>.</span></h1><p class="subtitle">Read a facial expression, test a harder pose, and inspect the prediction in JSON.</p></div><nav class="studioNav" aria-label="Studio sections"><a href="#challenge">Challenge</a><a href="#session">JSON report</a><a href="#benchmark">Test results</a></nav></div>
+<div class="workspace">
+<section class="card input"><div class="cardhead"><h2>Input frame</h2><span class="chip" id="sourceTag">Sample portrait</span></div>
+<div class="stage"><video id="video" muted playsinline hidden></video><canvas id="frame" width="640" height="480" aria-label="Input image with detected face and landmarks"></canvas><div class="stageFoot"><span id="frameInfo">SAMPLE / GRACE HOPPER</span><span id="count">—</span></div></div>
+<div class="controls"><button id="camera" class="primary" type="button"><span aria-hidden="true">◉</span> <span id="camText">Start camera</span></button><button id="upload" type="button"><span aria-hidden="true">＋</span> Upload photo</button><label class="samplePicker">Try a sample <select id="sample"><option value="sample.jpg">Studio portrait</option><option value="samples/astronaut.jpg">Astronaut portrait</option><option value="samples/low-light.jpg">Low-light portrait</option><option value="samples/no-face.png">No-face test</option></select></label><input id="file" type="file" accept="image/*" hidden></div>
+<div class="toggles"><label><input id="points" type="checkbox" checked> Show landmarks</label><span>Images stay on your device</span></div>
+<p id="notice" role="status">Loading the sample and models…</p>
+</section>
+<section class="card results"><div class="cardhead"><h2>Model output</h2><span class="chip" id="classCount">8 expressions</span></div>
+<div class="modeControl"><label for="mode">Recognition mode</label><select id="mode"><option value="balanced">Studio · 8 expressions</option><option value="previous">Previous · 7 expressions</option></select></div><div class="prediction"><span class="eyebrow">TOP EXPRESSION</span><div class="resultRow"><strong id="prediction">Waiting</strong><span id="topScore">—</span></div></div>
+<p id="marginNote" class="margin-note">Waiting for a face.</p><div class="breakdown"><h3>Expression scores</h3><div id="scores"></div></div>
+<div class="metrics"><div><span>Inference time</span><b id="latency">—</b></div><div><span>Live analysis rate</span><b id="rate">—</b></div></div></section>
+</div>
+<section class="inspector card" aria-labelledby="inspectTitle"><div class="inspectText"><h2 id="inspectTitle">What the CNN sees</h2><p id="inspectMessage">The aligned grayscale crop appears here after detection.</p><div id="referenceTools" hidden><button type="button" id="reference" disabled>Use relaxed face as reference</button><p id="change" aria-live="off"></p></div><a href="#session">Open JSON report</a></div><figure><canvas id="gray" width="64" height="64" aria-label="Actual grayscale input"></canvas><figcaption>64 × 64 input</figcaption></figure></section>
+<section class="extras">
+<section id="challenge" class="card panel"><h2>Expression challenge</h2><p>Choose a pose, try it on camera, then check what the model saw.</p>
+<label for="target">Pose to try</label><select id="target"><option>Surprise</option><option>Fear</option><option>Disgust</option><option>Angry</option><option>Sad</option><option>Happy</option><option>Neutral</option><option>Contempt</option></select>
+<p id="cue"></p><button id="checkAttempt" type="button" disabled>Check this frame</button>
+<p id="attemptResult" role="status">A detected face is needed to record an attempt.</p></section>
+<section id="session" class="card panel"><h2>Prediction report</h2><p>Open a report file in VS Code to follow the current photo or camera session. The file contains scores and timing. Images stay out of the report.</p>
+<div class="reportButtons"><button type="button" id="connect">Choose JSON file</button><button type="button" id="download" disabled>Download JSON</button></div>
+<p id="fileStatus" role="status"></p><details><summary>Preview JSON</summary><pre id="jsonPreview">Waiting for the first prediction.</pre></details></section></section>
+<section class="method" id="method"><h2>Inside the model</h2><div class="steps"><div><h3>Locate the face</h3><p>A detector finds a face. A second network marks 68 points around the eyes, nose, mouth and jaw.</p></div><div><h3>Align the image</h3><p>The eye positions straighten the face. The crop becomes a 64 × 64 grayscale image with normalized pixels.</p></div><div><h3>Score the expression</h3><p>Studio combines Mini-Xception with FER+, which adds Contempt. Close scores mean the face could match more than one expression. A visible expression can differ from how a person feels.</p></div></div></section><section class="method" id="benchmark"><h2>How accurate is it?</h2><p id="testSummary">Loading evaluation results…</p><details><summary>Results for each expression</summary><table><thead><tr><th>Expression</th><th>Test images</th><th>Previous recall</th><th>Studio recall</th></tr></thead><tbody id="classResults"></tbody></table><p>Recall is the share of images with that label that the classifier got right. Both versions were evaluated on the same pre-cropped faces. Live results also depend on face detection and lighting.</p></details>
+<div class="error-study"><label for="studyLabel">Explore a labeled expression</label>
+<select id="studyLabel"><option>Fear</option><option>Surprise</option><option>Disgust</option><option>Angry</option><option>Happy</option><option>Sad</option><option>Neutral</option></select>
+<p id="studyResult" aria-live="polite">Loading counts…</p></div></section>
+</main><footer><div class="shell">Expression Lab <span>Mini-Xception · FER+</span></div></footer>
+</body></html>

@@ -1,0 +1,62 @@
+{
+  "schema_version": "3.0",
+  "session_id": "7e8befee-50f5-4010-b507-438888b1bfe6",
+  "started_at": "2026-12-01T16:55:08.209Z",
+  "ended_at": null,
+  "source": "Sample portrait",
+  "frame_count": 1,
+  "faces_found": 1,
+  "latest": {
+    "time": "2026-12-01T16:55:11.327Z",
+    "source": "Sample portrait",
+    "model": "Expression Studio",
+    "mode": "balanced",
+    "top_expression": "Neutral",
+    "runner_up": "Sad",
+    "margin_points": 59.89,
+    "reading": "clear lead",
+    "mean_brightness": 128,
+    "face_box": {
+      "x": 155.4116888526077,
+      "y": 154.95440552997468,
+      "width": 213.88389100784997,
+      "height": 192.6441607083871
+    },
+    "frame_size": [
+      512,
+      600
+    ],
+    "scores": {
+      "Neutral": 0.7229511606145341,
+      "Sad": 0.12405772823316903,
+      "Angry": 0.0725702579392986,
+      "Happy": 0.03834055214064736,
+      "Fear": 0.028442335481200277,
+      "Surprise": 0.006503032314423954,
+      "Contempt": 0.005721123744317164,
+      "Disgust": 0.001413809532409459
+    },
+    "status": "face detected",
+    "inference_ms": 3029.4
+  },
+  "timeline": [
+    {
+      "time": "2026-12-01T16:55:11.327Z",
+      "expression": "Neutral",
+      "top_score": 0.7229511606145341,
+      "mode": "balanced"
+    }
+  ],
+  "challenge_attempts": [
+    {
+      "time": "2026-12-01T16:55:11.380Z",
+      "frame_time": "2026-12-01T16:55:11.327Z",
+      "target": "Surprise",
+      "detected": "Neutral",
+      "matched": false,
+      "target_score": 0.006503032314423954,
+      "mode": "balanced"
+    }
+  ],
+  "score_note": "Scores describe visible expressions. Close scores can be ambiguous."
+}

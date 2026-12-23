@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+.vercel/
+.openai/
+.DS_Store
+.env
+.env.*
+my-run/
+run/
+data/
+*.parquet
+fer2013.csv
+reports/*.json
+!reports/example-prediction.json
+
+# Restored large assets and optional checkpoints
+models/*.h5
+training/*.keras
+web/models/**/*.bin
+web/models/ferplus/*.onnx
+web/models/studio.json
+web/vendor/face-api.js
+web/vendor/ort/*.wasm
+web/vendor/ort/ort.wasm.min.js
+web/samples/
+web/sample.jpg

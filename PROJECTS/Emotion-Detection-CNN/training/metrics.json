@@ -1,0 +1,96 @@
+{
+  "initialization": "pretrained FER2013",
+  "test_partition": "PrivateTest",
+  "counts": {
+    "Training": 28709,
+    "PublicTest": 3589,
+    "PrivateTest": 3589
+  },
+  "accuracy": 0.6595151852883812,
+  "labels": [
+    "Angry",
+    "Disgust",
+    "Fear",
+    "Happy",
+    "Sad",
+    "Surprise",
+    "Neutral"
+  ],
+  "confusion_matrix": [
+    [
+      280,
+      2,
+      58,
+      15,
+      73,
+      11,
+      52
+    ],
+    [
+      14,
+      34,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      62,
+      2,
+      231,
+      16,
+      101,
+      71,
+      45
+    ],
+    [
+      21,
+      1,
+      19,
+      753,
+      28,
+      18,
+      39
+    ],
+    [
+      50,
+      2,
+      58,
+      25,
+      328,
+      9,
+      122
+    ],
+    [
+      8,
+      1,
+      55,
+      21,
+      6,
+      315,
+      10
+    ],
+    [
+      21,
+      2,
+      32,
+      29,
+      103,
+      13,
+      426
+    ]
+  ],
+  "correct": 2367,
+  "epochs_run": 2,
+  "selected_epoch": 1,
+  "validation_accuracy_by_epoch_rounded": [
+    0.6559,
+    0.6539
+  ],
+  "learning_rate": 0.0001,
+  "batch_size": 64,
+  "seed": 42,
+  "source": "https://huggingface.co/datasets/Aaryan333/fer2013_train_publicTest_privateTest",
+  "scope": "Classifier on pre-cropped FER2013 faces. Initialization used public FER2013 pretrained weights."
+}

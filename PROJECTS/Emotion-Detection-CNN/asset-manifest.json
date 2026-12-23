@@ -1,0 +1,94 @@
+[
+  {
+    "path": "web/sample.jpg",
+    "sha256": "6f61c3d5a8b03a40106bfd58557d87c2024f0298ce59702793654f5350ac86fc",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/sample.jpg"
+    ]
+  },
+  {
+    "path": "web/samples/astronaut.jpg",
+    "sha256": "e64230a98e54543ca936cb52c19ebdaae8c7fda142655448ef1d185b8e49664c",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/samples/astronaut.jpg"
+    ]
+  },
+  {
+    "path": "web/samples/no-face.png",
+    "sha256": "5dfa0558c187971601009c8f7a7d70b096ec8117a098f74b769ee806f3a4887c",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/samples/no-face.png"
+    ]
+  },
+  {
+    "path": "web/samples/low-light.jpg",
+    "sha256": "436afe40e2d0791d337ef55d56c5c47f4ee1b96af7338fe5186579f5a519520a",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/samples/low-light.jpg"
+    ]
+  },
+  {
+    "path": "web/vendor/face-api.js",
+    "sha256": "0160f7af3a8c78cece45c7ecc765383bad74becfd438bb787cdd627b2d6f2cf6",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/vendor/face-api.js"
+    ]
+  },
+  {
+    "path": "web/models/expression.bin",
+    "sha256": "18678e89ab0d207808f5be391e4f690b9d1d3fc8bf733fcd6cca4ff16e8ba5d8",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/models/expression.bin"
+    ]
+  },
+  {
+    "path": "web/models/face_landmark_68_tiny_model.bin",
+    "sha256": "b98e9f2f7da76f8a6dda9741a36ed485b224b889d552de2b2c1bb16217f67bfc",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/models/face_landmark_68_tiny_model.bin"
+    ]
+  },
+  {
+    "path": "web/models/studio.json",
+    "sha256": "f9d177253c5c1f8430510ec7e8ec8da0700023358a7b49a90a9aea09ac2ff324",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/models/studio.json"
+    ],
+    "gzip": "assets/studio.json.gz"
+  },
+  {
+    "path": "web/models/tiny_face_detector_model.bin",
+    "sha256": "b7503ce7df31039b1c43316a9b865cab6a70dd748cc602d3fa28b551503c3871",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/models/tiny_face_detector_model.bin"
+    ]
+  },
+  {
+    "path": "web/vendor/ort/ort.wasm.min.js",
+    "sha256": "654435ead2d823e56d5893ec53be49f6ddb7e827096561aae63501071470cf23",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/vendor/ort/ort.wasm.min.js"
+    ]
+  },
+  {
+    "path": "web/models/companion/expression.bin",
+    "sha256": "aba3a67a16c90e8ac11efbe16d9f57584264d256db7dbe5ca68cbf6a3ec65ab1",
+    "urls": [
+      "https://gowda-expression-lab.vercel.app/models/companion/expression.bin"
+    ]
+  },
+  {
+    "path": "models/expression.h5",
+    "sha256": "59534287fdfb125e30a94400296c25ea9f5d706fca93dd8adbbbed916799ea0e",
+    "urls": [
+      "https://raw.githubusercontent.com/oarriaga/face_classification/master/trained_models/emotion_models/fer2013_mini_XCEPTION.102-0.66.hdf5"
+    ]
+  },
+  {
+    "path": "models/companion-start.h5",
+    "sha256": "65443bbf9291ab3bd838edd8e172e8b714ebb9b399712933d44f80bb2ddeefd2",
+    "urls": [
+      "https://raw.githubusercontent.com/oarriaga/face_classification/master/trained_models/emotion_models/fer2013_mini_XCEPTION.110-0.65.hdf5"
+    ]
+  }
+]
